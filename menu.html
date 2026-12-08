@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu · The Taste of Sikkim</title>
+<meta name="description" content="Full menu with prices: thukpa, thenthuk, phaley, fried rice, wraps, salads, coffee, matcha, mocktails and frappes.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+  <a href="index.html" aria-label="The Taste of Sikkim - home"><img class="logo" src="images/logo.png" alt="The Taste of Sikkim - from Kuki's kitchen"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <ul>
+    <li><a class="link" href="index.html">Home</a></li>
+    <li><a class="link" href="about.html">About</a></li>
+    <li><a class="link active" href="menu.html">Menu</a></li>
+    <li><a class="link" href="gallery.html">Showcase</a></li>
+    <li><a class="link" href="contact.html">Visit Us</a></li>
+  </ul>
+</div></header>
+
+<div class="banner"><div class="wrap"><p class="eyebrow">Menu</p><h1>What's cooking</h1><p>Prices in Indian rupees (₹)</p></div></div>
+<section><div class="wrap">
+  <div class="center"><h2>Pick your category</h2></div>
+  <div class="menu-tools" id="menu-tabs"></div>
+  <input class="search" id="menu-search" type="search" placeholder="Search the menu, e.g. thukpa, mango, paneer…" aria-label="Search menu">
+  <div class="legend"><span><i class="veg"></i>Veg</span><span><i class="nv"></i>Non-veg (egg or chicken)</span></div>
+  <div class="menu-grid" id="menu-grid"></div>
+  <p class="none" id="none">No dishes match your search.</p>
+
+  <div class="center" style="margin-top:70px"><p class="eyebrow">Original menu</p><h2>Our printed menu</h2><p class="lead">Tap any card to enlarge.</p></div>
+  <div class="cards-original">
+    <img data-lb="menu" src="images/menu1.jpg" alt="Menu: mocktails and milk frappe" loading="lazy">
+    <img data-lb="menu" src="images/menu2.jpg" alt="Menu: iced coffee, hot coffee, beverages" loading="lazy">
+    <img data-lb="menu" src="images/menu3.jpg" alt="Menu: thukpa, thenthuk, phaley, fried rice" loading="lazy">
+    <img data-lb="menu" src="images/menu4.jpg" alt="Menu: breakfast and salad" loading="lazy">
+    <img data-lb="menu" src="images/menu5.jpg" alt="Menu: iced matcha latte" loading="lazy">
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <img src="images/logo.png" alt="The Taste of Sikkim">
+    <div>New Shimla Road, BCS, Shimla, Himachal Pradesh<br>Open daily · 11:30 AM – 9:00 PM</div>
+    <div><a href="menu.html">Menu</a> · <a href="gallery.html">Showcase</a> · <a href="contact.html">Visit Us</a></div>
+  </div>
+  <p class="copy">Student website project for The Taste of Sikkim, built with the owner's permission. Photos and menu belong to the cafe.</p>
+</div></footer>
+<div class="lb" role="dialog" aria-label="Image viewer"><button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&#8249;</button><img alt=""><button class="n" aria-label="Next">&#8250;</button></div>
+<script src="js/main.js"></script>
+</body></html>
